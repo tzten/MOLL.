@@ -4,186 +4,253 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>La marca · MOLL</title>
-  <link rel="stylesheet" href="css/col·lecció.css">
+
+  <link rel="stylesheet" href="css/colleccio.css">
   <link rel="stylesheet" href="css/lamarca.css">
   <link rel="stylesheet" href="https://use.typekit.net/ccy2jjh.css">
 </head>
 
 <body>
 
+  <!-- HEADER -->
+
   <header class="header">
+
     <a href="index.html" class="logo-link" aria-label="Pàgina principal de MOLL">
-      <img class="logo" src="imatges/IsotipMoll.png" alt="MOLL">
+      <img
+        class="logo"
+        src="imatges/IsotipMoll.png"
+        alt="MOLL"
+      >
     </a>
+
     <nav class="nav" aria-label="Navegació principal">
-      <a href="col·lecció.html">COL·LECCIÓ</a>
+      <a href="colleccio.html">COL·LECCIÓ</a>
       <a href="lamarca.html" aria-current="page">LA MARCA</a>
       <a href="favorits.html">FAVORITS</a>
       <a href="bossa.html">BOSSA · 0</a>
     </nav>
+
   </header>
+
 
   <main class="brand-page">
 
-    <p class="brand-kicker">COSTA BRAVA · MEDITERRANI</p>
+    <!-- 01 — PORTADA AMB VÍDEO -->
 
-    <h1 class="brand-title">La marca</h1>
+    <section class="brand-opening">
 
-    <section class="brand-intro" aria-label="Presentació de MOLL">
-      <p class="brand-intro-label">MOLL, A PROP DEL MAR</p>
+      <video
+        class="opening-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+      >
+        <source src="imatges/VIDEO-LOOP.mp4" type="video/mp4">
+        El teu navegador no pot reproduir aquest vídeo.
+      </video>
 
-      <p class="brand-lead">
-        Una manera de vestir l’estiu amb calma, personalitat i una mica de sal a la pell.
-      </p>
-    </section>
+      <div class="opening-overlay">
 
-    <section class="brand-story">
+        <span class="opening-location">
+          COSTA BRAVA, CATALUNYA
+        </span>
 
-      <h2>Dies llargs.<br>Ritme propi.</h2>
+        <div class="opening-caption">
 
-      <div class="brand-copy">
-        <p>
-          MOLL s’inspira en la vida vora el mar i en aquells moments que voldríem allargar: un bany sense pressa, una sobretaula a l’ombra, l’última llum del dia.
-        </p>
+          <h1>
+            Una marca<br>
+            inspirada en l'estiu.
+          </h1>
 
-        <p>
-          Creem peces per acompanyar aquests instants. Bikinis, banyadors i complements amb una mirada mediterrània, pensats per combinar-se amb naturalitat i fer-te sentir tu mateixa.
-        </p>
+          <p>
+            MOLL neix de la manera com vivim l'estiu:
+            sense presses, al voltant d'una taula i sempre
+            amb ganes de quedar-nos una estona més.
+          </p>
+
+        </div>
+
       </div>
 
     </section>
 
-    <!-- ===== FUNDADORS ===== -->
 
-    <section class="founders" aria-labelledby="founders-title">
+    <!-- 02 — HISTÒRIA -->
 
-      <div class="founders-heading">
+    <section class="brand-story" id="historia">
 
-        <h2 id="founders-title">
-          Sis persones.<br>Una mateixa idea.
+      <div class="story-label">
+        <span>01 — D'ON VENIM</span>
+        <span>LA FILOSOFIA MOLL</span>
+      </div>
+
+      <div class="story-content">
+
+        <h2>
+          No tenim<br>
+          <em>pressa.</em>
         </h2>
 
+        <div class="story-text">
+
+          <p>
+            MOLL és una marca de banyadors i complements
+            inspirada en la cultura de la sobretaula de la
+            Costa Brava i en la manera de viure l'estiu sense presses.
+          </p>
+
+          <p>
+            A través del disseny, reinterpretem elements quotidians
+            com les begudes, els aliments i els objectes de taula
+            per transformar-los en peces originals amb un toc
+            bohemi i artesanal.
+          </p>
+
+          <p>
+            Cada banyador neix d'una inspiració pròpia i té una
+            història i un personatge que li donen personalitat.
+            MOLL celebra les trobades, les converses que s'allarguen
+            i el plaer de compartir.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 03 — PERSONES -->
+
+    <section class="people-section">
+
+      <div class="people-heading">
+
+        <div>
+          <span class="section-index">02 — LES PERSONES</span>
+
+          <h2>
+            Darrere<br>
+            de MOLL.
+          </h2>
+        </div>
+
         <p>
-          Darrere de MOLL hi ha sis fundadors que comparteixen una manera d’entendre l’estiu i la Costa Brava.
+          Sis mirades diferents, una mateixa manera
+          d'entendre l'estiu.
         </p>
 
       </div>
 
-      <div class="founders-grid">
 
-        <!-- FUNDADORA 01 -->
-        <article class="founder-card">
+      <div class="people-grid">
 
-          <div class="founder-portrait">
+        <article class="person person-one">
+
+          <div class="person-image">
             <img src="imatges/xixi.jpg" alt="Xiadí Troyano">
+            <span class="person-number">01</span>
           </div>
 
-          <h3>Xiadí Troyano</h3>
-          <p>COFUNDADORA (DISSENY WEB / FOTO I VIDEO)</p>
+          <div class="person-info">
+            <h3>Xiadí Troyano</h3>
+            <p>COFUNDADORA · DISSENY WEB / FOTO I VÍDEO</p>
+          </div>
 
         </article>
 
-        <!-- FUNDADORA 02 -->
-        <article class="founder-card">
 
-          <div class="founder-portrait">
+        <article class="person person-two">
+
+          <div class="person-image">
             <img src="imatges/fundadora2.jpg" alt="Ten Shreshta">
+            <span class="person-number">02</span>
           </div>
 
-          <h3>Ten Shreshta</h3>
-          <p>COFUNDADORA (DISSENY WEB / DISSENY GRÀFIC)</p>
+          <div class="person-info">
+            <h3>Ten Shreshta</h3>
+            <p>COFUNDADORA · DISSENY WEB / DISSENY GRÀFIC</p>
+          </div>
 
         </article>
 
-        <!-- FUNDADORA 03 -->
-        <article class="founder-card">
 
-          <div class="founder-portrait">
+        <article class="person person-three">
+
+          <div class="person-image">
             <img src="imatges/fundadora3.jpg" alt="Juliet Valera">
+            <span class="person-number">03</span>
           </div>
 
-          <h3>Juliet Valera</h3>
-          <p>COFUNDADORA (DISSENY GRÀFIC / IL·LUSTRACIÓ)</p>
+          <div class="person-info">
+            <h3>Juliet Valera</h3>
+            <p>COFUNDADORA · DISSENY GRÀFIC / IL·LUSTRACIÓ</p>
+          </div>
 
         </article>
 
-        <!-- FUNDADORA 04 -->
-        <article class="founder-card">
 
-          <div class="founder-portrait">
+        <article class="person person-four">
+
+          <div class="person-image">
             <img src="imatges/fundadora4.jpg" alt="Laia Martí">
+            <span class="person-number">04</span>
           </div>
 
-          <h3>Laia Martí</h3>
-          <p>COFUNDADORA (DISSENY GRÀFIC / FOTO I VIDEO)</p>
+          <div class="person-info">
+            <h3>Laia Martí</h3>
+            <p>COFUNDADORA · DISSENY GRÀFIC / FOTO I VÍDEO</p>
+          </div>
 
         </article>
 
-        <!-- FUNDADORA 05 -->
-        <article class="founder-card">
 
-          <div class="founder-portrait">
+        <article class="person person-five">
+
+          <div class="person-image">
             <img src="imatges/fundadora5.jpg" alt="Laia Llompart">
+            <span class="person-number">05</span>
           </div>
 
-          <h3>Laia Llompart</h3>
-          <p>COFUNDADORA (MARKETING / FOTO I VIDEO)</p>
+          <div class="person-info">
+            <h3>Laia Llompart</h3>
+            <p>COFUNDADORA · MÀRQUETING / FOTO I VÍDEO</p>
+          </div>
 
         </article>
 
-        <!-- FUNDADOR 06 -->
-        <article class="founder-card">
 
-          <div class="founder-portrait">
+        <article class="person person-six">
+
+          <div class="person-image">
             <img src="imatges/fundador6.jpg" alt="Víctor Subiros">
+            <span class="person-number">06</span>
           </div>
 
-          <h3>Víctor Subiros</h3>
-          <p>COFUNDADOR (FOTO I VIDEO)</p>
+          <div class="person-info">
+            <h3>Víctor Subiros</h3>
+            <p>COFUNDADOR · FOTO I VÍDEO</p>
+          </div>
 
         </article>
 
       </div>
-    </section>
-
-    <section class="brand-note" aria-label="Filosofia de MOLL">
-      <p>Fet a i per la Costa Brava</p>
-    </section>
-
-    <section class="brand-values" aria-label="L’esperit de MOLL">
-
-      <article class="brand-value">
-        <span>01 — L’ORIGEN</span>
-        <h3>Arrels mediterrànies</h3>
-        <p>La Costa Brava és el nostre paisatge i el punt de partida de cada col·lecció.</p>
-      </article>
-
-      <article class="brand-value">
-        <span>02 — L’ESTIL</span>
-        <h3>Sense presses</h3>
-        <p>Ens agrada l’estiu que s’allarga i les peces que t’acompanyen al teu ritme.</p>
-      </article>
-
-      <article class="brand-value">
-        <span>03 — L’ACTITUD</span>
-        <h3>Ser tu mateixa</h3>
-        <p>Una estètica pròpia, còmoda i lliure, per gaudir del mar a la teva manera.</p>
-      </article>
 
     </section>
 
-    <div class="brand-cta">
-      <a href="col·lecció.html">DESCOBREIX LA COL·LECCIÓ</a>
-    </div>
+
 
   </main>
 
 
-<!-- =========================================
-     FOOTER MOLL
-========================================= -->
+  <!-- FOOTER -->
 
+ 
 <footer class="moll-footer">
 
   <div class="footer-top">
@@ -191,8 +258,8 @@
       <a href="#" class="footer-logo">MOLL</a>
 
       <p class="footer-slogan">
-          ESTIU TOT L’ANY.<br>
-          MADE IN MEDITERRÀNIA.
+          NO TENIM PRESSA<br>
+          INSPIRAT EN EL MEDITERRANI.
       </p>
 
   </div>
@@ -201,28 +268,24 @@
 
       <div class="footer-column">
           <h3>EXPLORA</h3>
-          <a href="#colleccio">Col·lecció</a>
-          <a href="#banyadors">Banyadors</a>
-          <a href="#accessoris">Accessoris</a>
-          <a href="#marca">La marca</a>
+          <a href="colleccio.html">Col·lecció</a>
+          <a href="lamarca.html">La marca</a>
       </div>
 
       <div class="footer-column">
           <h3>AJUDA</h3>
           <a href="#">Contacte</a>
           <a href="#">Enviaments i devolucions</a>
-          <a href="#">Guia de talles</a>
           <a href="#">Preguntes freqüents</a>
       </div>
 
       <div class="footer-column">
           <h3>SEGUEIX-NOS</h3>
-          <a href="https://www.instagram.com/" target="_blank">Instagram ↗</a>
-          <a href="https://www.pinterest.com/" target="_blank">Pinterest ↗</a>
+          <a href="https://www.instagram.com/som.moll/" target="_blank" rel="noopener noreferrer">Instagram</a>
       </div>
 
       <div class="footer-newsletter">
-          <h3>UNA MICA DE MOLL A LA TEVA SAFATA</h3>
+          <h3>NO ET PERDIS RES</h3>
           <p>
               Novetats, moments d'estiu i coses boniques.
           </p>
@@ -244,13 +307,7 @@
 
       <span>© MOLL 2026</span>
 
-      <span>ESTIU TOT L’ANY</span>
-
-      <div class="footer-legal">
-          <a href="#">Privacitat</a>
-          <a href="#">Cookies</a>
-          <a href="#">Condicions</a>
-      </div>
+      <span>NO TENIM PRESSA</span>
 
   </div>
 

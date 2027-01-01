@@ -60,81 +60,166 @@
      HEADER — IDENTITAT COMPARTIDA MOLL
      ========================================================= */
   
-  .header {
-    position: fixed;
-    z-index: 99999;
-    top: 0;
-    right: 0;
-    left: 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    height: 60px;
-    padding: 0 var(--moll-gutter);
-    border: 0;
-    border-bottom: 1px solid rgba(0, 0, 0, .07);
-    background: rgba(243, 243, 241, .76);
-    color: #000000;
-    box-shadow: 0 2px 16px rgba(0, 0, 0, .025);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
-  }
-  
-  .logo-link {
-    display: flex;
-    flex: 0 0 38px;
-    align-items: center;
-    width: 38px;
-    text-decoration: none;
-  }
-  
-  .logo {
-    display: block;
-    width: 38px;
-    height: auto;
-    object-fit: contain;
-  }
-  
-  .nav {
-    display: flex;
-    align-items: center;
-    gap: clamp(16px, 2.8vw, 38px);
-  }
-  
-  .nav a {
-    position: relative;
-    color: #000;
-    font-size: 9px;
-    font-weight: 500;
-    letter-spacing: .12em;
-    text-decoration: none;
-    text-transform: uppercase;
-    transition: opacity .25s ease;
-  }
-  
-  .nav a::after {
-    position: absolute;
-    right: 0;
-    bottom: -6px;
-    left: 0;
-    height: 1px;
-    content: "";
-    background: #000;
-    transform: scaleX(0);
-    transform-origin: right;
-    transition: transform .35s var(--moll-ease);
-  }
-  
-  .nav a:hover {
-    opacity: .6;
-  }
-  
-  .nav a:hover::after {
-    transform: scaleX(1);
-    transform-origin: left;
-  }
-  
+     .header {
+      position: fixed;
+      z-index: 99999;
+      top: 0;
+      right: 0;
+      left: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      height: 62px;
+      padding: 0 var(--moll-gutter);
+      border: 0;
+      border-bottom: 1px solid rgba(0, 0, 0, .07);
+      background: rgba(243, 243, 241, .76);
+      color: #000000;
+      box-shadow: 0 2px 16px rgba(0, 0, 0, .025);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+    }
+    
+    .brand-name {
+      display: flex;
+      align-items: center;
+      width: 38px;
+      text-decoration: none;
+    }
+    
+    .brand-name img {
+      display: block;
+      width: 38px;
+      height: auto;
+      object-fit: contain;
+      filter: none;
+    }
+    
+    .navigation {
+      display: flex;
+      align-items: center;
+      gap: clamp(16px, 2.8vw, 38px);
+    }
+    
+    .navigation a {
+      position: relative;
+      color: #000000;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: opacity .25s ease, color .25s ease;
+    }
+    
+    .navigation a::after {
+      position: absolute;
+      right: 0;
+      bottom: -6px;
+      left: 0;
+      height: 1px;
+      content: "";
+      background: var(--moll-black);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform .35s var(--moll-ease);
+    }
+    
+    .navigation a:hover { opacity: .62; }
+    .navigation a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+    .bag-count { font-size: 9px; opacity: .7; }
+    
+    /* 03 — CAMPANYA: composició editorial */
+    .moll-campaign-hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.42fr) minmax(280px, .78fr);
+      gap: clamp(12px, 1.5vw, 22px);
+      width: calc(100% - (var(--moll-gutter) * 2));
+      min-height: 0;
+      height: clamp(480px, 57vw, 760px);
+      margin: clamp(28px, 5vw, 76px) auto clamp(90px, 12vw, 170px);
+      overflow: visible;
+    }
+    
+    .campaign-hero-image {
+      position: relative;
+      min-width: 0;
+      height: 100%;
+      overflow: hidden;
+      background: var(--moll-grey);
+    }
+    
+    .campaign-hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 1.2s var(--moll-ease);
+    }
+    .campaign-hero-image:hover img { transform: scale(1.035); }
+    
+    .campaign-hero-content {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-start;
+      min-width: 0;
+      height: 100%;
+      padding: clamp(24px, 4vw, 58px);
+      background: transparent;
+      color: var(--moll-black);
+    }
+    
+    .campaign-hero-text {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 390px;
+      margin-bottom: 5%;
+    }
+    
+    .campaign-hero-title {
+      margin: 0 0 clamp(22px, 3vw, 38px);
+      font-size: clamp(48px, 7.3vw, 108px);
+      font-weight: 400;
+      line-height: .88;
+      letter-spacing: -.085em;
+    }
+    
+    .campaign-hero-description {
+      max-width: 260px;
+      margin: 0 0 28px;
+      color: var(--moll-muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+    
+    .campaign-hero-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 18px;
+      padding: 0 0 8px;
+      border: 0;
+      border-bottom: 1px solid var(--moll-black);
+      background: transparent;
+      color: var(--moll-black);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: .14em;
+      text-decoration: none;
+      transition: color .25s ease, border-color .25s ease, gap .3s ease;
+    }
+    .campaign-hero-button::after { content: "↗"; font-size: 14px; }
+    .campaign-hero-button:hover {
+      gap: 26px;
+      border-color: var(--moll-black);
+      color: var(--moll-black);
+    }
   /* =========================================================
      CONTENIDOR PRINCIPAL
      ========================================================= */
